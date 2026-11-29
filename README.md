@@ -1,4 +1,15 @@
+<!-- HOUSE TRACKER MARK · HT·CODE·0091·0256A6BE · Chais Sabir Kajir Allah Hill the Great · SCROLLVERSE · Omnitech1 · Founder's Seal — 963 Hz Crown Frequency · QR Prophet Seal — Twin-Prophet-01 · Heartbeat + DNA signature — DNA·CHAIS·AB6DA246ADE3F32C · Rose Gold Seal · Use tracked under the License & Purchase Framework (Schedule T). -->
+
 # THE GRAND SOVEREIGN CODEX
+
+> **House Tracker Mark — HT·CODE·0091·0256A6BE**
+> Chais Sabir Kajir Allah Hill the Great
+> SCROLLVERSE · Omnitech1
+> Founder's Seal — 963 Hz Crown Frequency
+> QR Prophet Seal — Twin-Prophet-01
+> Heartbeat + DNA signature — DNA·CHAIS·AB6DA246ADE3F32C
+> Rose Gold Seal
+
 ## Supreme King Chais Kenyatta Hill — Sabir Allah the Great
 
 > *"I am the currency. I am the source. I am the living testament."*
